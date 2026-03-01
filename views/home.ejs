@@ -1,0 +1,277 @@
+<!-- @format -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- CSS -->
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Font Awesome -->
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap CSS -->
+
+    <title>Makeup Shop</title>
+  </head>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="/img/logo.webp" alt="logo" />
+      <h2>Over The Counter</h2>
+    </div>
+    <div class="nav-items">
+      <ul class="nav-list">
+        <li class="item"><a class="nav-link" href="/">Home</a></li>
+        <li class="dropdown">
+          <a href="#products" class="dropbtn"
+            >Products<i class="fas fa-chevron-down"></i
+          ></a>
+          <div class="dropdown-content">
+            <a href="#face">Face</a>
+            <a href="#skincare">Skincare</a>
+            <a href="#hair">Hair & Body</a>
+          </div>
+        </li>
+        <li class="item">
+          <a class="nav-link" href="/services">Our Services</a>
+        </li>
+        <li class="item">
+          <a class="nav-link" href="/contact">Contact Us</a>
+        </li>
+      </ul>
+    </div>
+    <div class="buttons">
+      <button class="login">Log In</button>
+      <button class="signup">Sign Up</button>
+    </div>
+  </nav>
+
+  <body>
+    <!-- Products menu -->
+    <div id="products">
+      <header><H1>Our Products</H1></header>
+
+      <!-- Face Products -->
+      <section class="face" id="face">
+        <h2>Face</h2>
+        <div class="products-list">
+          <!-- Product 1 -->
+          <div class="product" style="width: 18rem">
+            <img src="/img/concealer.png" alt="concealer" class="product-img" />
+            <div class="product-badge">
+              <h3 class="product-title">Haus Labs Concealer</h3>
+              <p class="product-description">
+                Triclone Skin Tech Hydrating + De-puffing Concealer with
+                Fermented Arnica
+              </p>
+              <button class="product-btn">Shop Now!</button>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product" style="width: 18rem">
+            <img src="./img/blush.png" alt="blush" class="product-img" />
+            <div class="product-badge">
+              <h3 class="product-title">Rare Beauty Blush</h3>
+              <p class="product-description">Soft Pinch Liquid Blush</p>
+              <button class="product-btn">Shop Now!</button>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product" style="width: 18rem">
+            <img src="./img/mascara.png" alt="mascara" class="product-img" />
+            <div class="product-badge">
+              <h3 class="product-title">L'oréal Mascara</h3>
+              <p class="product-description">
+                Perfect Strokes Universal Volumizing Mascara
+              </p>
+              <button class="product-btn">Shop Now!</button>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product" style="width: 18rem">
+            <img
+              src="./img/lip-gloss.png"
+              alt="lip-gloss"
+              class="product-img"
+            />
+            <div class="product-badge">
+              <h3 class="product-title">Summer Fridays Lip Gloss</h3>
+              <p class="product-description">
+                Lip Butter Balm Treatment for Hydration + Nourishing Shine
+              </p>
+              <button class="product-btn">Shop Now!</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skincare Products -->
+      <section class="skincare" id="skincare">
+        <h2>Skincare</h2>
+        <div class="products-list">
+          <!-- Product 1 -->
+          <div class="product" style="width: 18rem">
+            <img
+              src="./img/sunscreen.png"
+              alt="sunscreen"
+              class="product-img"
+            />
+            <div class="product-badge">
+              <h3 class="product-title">Avène Sunscreen</h3>
+              <p class="product-description">
+                Daily UV Defense Invisible Broad Spectrum SPF 36 Sunscreen
+              </p>
+              <button class="product-btn">Shop Now!</button>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product" style="width: 18rem">
+            <img
+              src="./img/moisturizer.png"
+              alt="moisturizer"
+              class="product-img"
+            />
+            <div class="product-badge">
+              <h3 class="product-title">Laneige Moisturizer</h3>
+              <p class="product-description">
+                Water Bank Blue Hyaluronic Gel Moisturizer with Mint Extract
+              </p>
+              <button class="product-btn">Shop Now!</button>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product" style="width: 18rem">
+            <img src="./img/toner.png" alt="toner" class="product-img" />
+            <div class="product-badge">
+              <h3 class="product-title">Glow Recipe Toner</h3>
+              <p class="product-description">
+                Watermelon Glow PHA + BHA Pore-Tight Toner
+              </p>
+              <button class="product-btn">Shop Now!</button>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product" style="width: 18rem">
+            <img src="./img/cleanser.png" alt="cleanser" class="product-img" />
+            <div class="product-badge">
+              <h3 class="product-title">Cerave Cleanser</h3>
+              <p class="product-description">
+                Glucoside Gentle Foaming Cleanser for Oily Skin
+              </p>
+              <button class="product-btn">Shop Now!</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hair & Body Products -->
+      <section class="hair" id="hair">
+        <h2>Hair & Body</h2>
+        <div class="products-list">
+          <!-- Product 1 -->
+          <div class="product" style="width: 18rem">
+            <img
+              src="./img/body-shimmer.png"
+              alt="body-shimmer"
+              class="product-img"
+            />
+            <div class="product-badge">
+              <h3 class="product-title">Fenty Beauty Body Shimmer</h3>
+              <p class="product-description">
+                Shimmer Body Oil Sun-Kissed Glow
+              </p>
+              <button class="product-btn">Shop Now!</button>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product" style="width: 18rem">
+            <img
+              src="./img/glazing-cream.webp"
+              alt="glazing-cream"
+              class="product-img"
+            />
+            <div class="product-badge">
+              <h3 class="product-title">Rhode Beauty Glazing Milk</h3>
+              <p class="product-description">
+                A nutrient-rich, lightweight essence that boosts barrier
+                function and provides immediate, luminous hydration
+              </p>
+              <button class="product-btn">Shop Now!</button>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product" style="width: 18rem">
+            <img
+              src="./img/curl-cream.png"
+              alt="curl-cream"
+              class="product-img"
+            />
+            <div class="product-badge">
+              <h3 class="product-title">Morrocan Oil Curl Cream</h3>
+              <p class="product-description">Intense Curl Cream</p>
+              <button class="product-btn">Shop Now!</button>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product" style="width: 18rem">
+            <img src="./img/hair-spray.png" alt="" class="product-img" />
+            <div class="product-badge">
+              <h3 class="product-title">Clinique Hair Spray</h3>
+              <p class="product-description">
+                Mini Luminous Hairspray Strong Hold
+              </p>
+              <button class="product-btn">Shop Now!</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="newsletter" id="newsletter">
+        <h2>Subscribe to our Newsletter for the latest drops:</h2>
+        <form>
+          <input type="email" placeholder="example@gmail.com" />
+          <button class="submit">Subscribe</button>
+        </form>
+      </div>
+      <div class="contact-box">
+        <div class="copywrite-box">
+          <p class="copywrite">
+            &copy; 2025 Over The Counter. All rights reserved.
+          </p>
+        </div>
+        <div class="contact" id="contact">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-pinterest"></i></a>
+        </div>
+      </div>
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
